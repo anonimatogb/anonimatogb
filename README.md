@@ -71,7 +71,11 @@ A personal portfolio website showcasing my projects, technical skills, and devel
 ## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anonimatogb&bg_color=171222&color=A970FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=anonimatogb&bg_color=171222&color=A970FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true"
+    alt="GitHub Contribution Activity"
+    width="100%"
+  />
 </p>
 
 ## Contact
