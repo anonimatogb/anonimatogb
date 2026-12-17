@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="AnonimatoGB Banner">
+</p>
 # 👨‍💻 Hello, I'm AnonimatoGB!
 
 <p align="center">
