@@ -10,18 +10,21 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:171222,100:6C35A8&height=3" width="100%" />
 </p>
 
-## 🚀 About Me
+##  About Me
 
-I'm a developer passionate about technology and software development, focused on building functional, organized, and efficient web systems.
+I'm a Systems Development graduate from **SENAI**, passionate about programming and building technology solutions.
 
-I enjoy turning ideas into real applications, exploring new technologies, and continuously improving my programming skills.
+My main focus is backend development, especially creating web systems using PHP, JavaScript, and MySQL. I also have experience with frontend technologies and database management.
 
-- 💻 Focused on Backend Development
-- ⚙️ Interested in Web Systems and Software Architecture
-- 📚 Always learning and improving
-- 🎯 Goal: Become a professional software developer
+I enjoy developing complete projects, solving problems through code, and constantly expanding my knowledge in software development.
 
-## 🛠️ Technologies & Tools
+-  **Education:** Systems Development — SENAI
+-  **Main Focus:** Backend Development
+-  **Interests:** Web Applications, Database Management & Software Architecture
+-  **Mindset:** Continuous Learning and Improvement
+-  **Goal:** Build reliable software solutions and grow as a developer.
+- 
+##  Technologies & Tools
 
 **Frontend**
 <p>
@@ -38,34 +41,43 @@ I enjoy turning ideas into real applications, exploring new technologies, and co
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
-## 📌 Featured Projects
+## Featured Projects
 
-### 🏆 ArenaEscolar
-A school sports management system developed to organize competitions, teams, participants, and match scores.
+<table>
+  <tr>
+    <td width="50%">
+      <h3>ArenaEscolar</h3>
+      A school sports management system designed to organize competitions, teams, participants, and match scores.
 
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+      **Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
-[View Repository](https://github.com/anonimatogb/ArenaEscolar)
+      <a href="https://github.com/anonimatogb/ArenaEscolar">View Repository</a>
+    </td>
+    <td width="50%">
+      <h3>Personal Portfolio</h3>
+      A personal portfolio website showcasing my projects, technical skills, and development journey.
 
-### 🌐 Personal Portfolio
-My personal portfolio, showcasing my projects, skills, and development journey.
+      **Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
-[View Repository](https://github.com/anonimatogb/anonimatogb.github.io)
+      <a href="https://github.com/anonimatogb/anonimatogb.github.io">View Repository</a>
+    </td>
+  </tr>
+</table>
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=anonimatogb&show_icons=true&theme=tokyonight&hide_border=true&title_color=A970FF&icon_color=A970FF" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anonimatogb&layout=compact&theme=tokyonight&hide_border=true&title_color=A970FF" />
 </p>
 
-## 📈 Contribution Activity
+##  Contribution Activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=anonimatogb&theme=tokyo-night&hide_border=true&area=true&color=A970FF" width="100%" />
 </p>
 
-## 📫 Contact
+##  Contact
 
 <p>
   <a href="https://github.com/anonimatogb">
