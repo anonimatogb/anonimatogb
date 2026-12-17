@@ -1,7 +1,6 @@
 <p align="center">
   <img src="assets/banner.png" width="100%" alt="AnonimatoGB Banner">
 </p>
-# 👨‍💻 Hello, I'm AnonimatoGB!
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=A970FF&center=true&vCenter=true&width=600&lines=Backend+Developer;PHP+%7C+MySQL+%7C+JavaScript;Building+Web+Systems;Always+Learning+Something+New" alt="Typing SVG" />
