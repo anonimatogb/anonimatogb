@@ -43,51 +43,52 @@ I enjoy developing complete projects, solving problems through code, and constan
 
 ## Featured Projects
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>ArenaEscolar</h3>
-      A school sports management system designed to organize competitions, teams, participants, and match scores.
+### ArenaEscolar
 
-      **Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+A school sports management system designed to organize competitions, teams, participants, and match scores.
 
-      <a href="https://github.com/anonimatogb/ArenaEscolar">View Repository</a>
-    </td>
-    <td width="50%">
-      <h3>Personal Portfolio</h3>
-      A personal portfolio website showcasing my projects, technical skills, and development journey.
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
 
-      **Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+[View Repository](https://github.com/anonimatogb/ArenaEscolar)
 
-      <a href="https://github.com/anonimatogb/anonimatogb.github.io">View Repository</a>
-    </td>
-  </tr>
-</table>
+---
 
-##  GitHub Statistics
+### Personal Portfolio
+
+A personal portfolio website showcasing my projects, technical skills, and development journey.
+
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript.
+
+[View Repository](https://github.com/anonimatogb/anonimatogb.github.io)
+
+## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=anonimatogb&show_icons=true&theme=tokyonight&hide_border=true&title_color=A970FF&icon_color=A970FF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anonimatogb&layout=compact&theme=tokyonight&hide_border=true&title_color=A970FF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anonimatogb&show_icons=true&hide_border=true&bg_color=171222&title_color=A970FF&icon_color=A970FF&text_color=FFFFFF&ring_color=A970FF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anonimatogb&layout=compact&hide_border=true&bg_color=171222&title_color=A970FF&text_color=FFFFFF" />
 </p>
 
-##  Contribution Activity
+## Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anonimatogb&theme=tokyo-night&hide_border=true&area=true&color=A970FF" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anonimatogb&bg_color=171222&color=A970FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" />
 </p>
 
-##  Contact
+## Contact
 
-<p>
+<p align="center">
   <a href="https://github.com/anonimatogb">
-    <img src="https://img.shields.io/badge/GitHub-171222?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-171222?style=for-the-badge&logo=github&logoColor=A970FF" alt="GitHub"/>
   </a>
-  <a href="https://www.instagram.com/anonimatogb/">
-    <img src="https://img.shields.io/badge/Instagram-171222?style=for-the-badge&logo=instagram&logoColor=A970FF" />
+  <a href="https://www.instagram.com/anonimato__gb/">
+    <img src="https://img.shields.io/badge/Instagram-171222?style=for-the-badge&logo=instagram&logoColor=A970FF" alt="Instagram"/>
+  </a>
+  <a href="https://anonimatogb.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-171222?style=for-the-badge&logo=googlechrome&logoColor=A970FF" alt="Portfolio"/>
   </a>
 </p>
 
 <p align="center">
-  <i>"Great things are built one line of code at a time."</i>
+  <i>Open to new opportunities and collaborations.</i>
 </p>
+
